@@ -1,13 +1,7 @@
-# 📑 Simple Todo-List
+# Weather App
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,html,css,react,js,tailwind" />
-  </a>
-</p>
+Aplicación web para consultar el clima de una ciudad con datos de OpenWeather. Desarrollada con React, TypeScript, Vite y Tailwind CSS.
 
-Aplicacion web para ver el clima de una ciudad, utiliza la API: OpenWeather para su creacion.
+## Vista previa
 
-## 📷 Captura
-
-![Captura del Todo List](/src/assets/Captura_Weather_App.png)
+![Weather App mostrando el clima de una ciudad](src/assets/Captura_Weather_App.png)
